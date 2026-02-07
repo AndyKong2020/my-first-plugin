@@ -1,0 +1,14 @@
+{
+  "name": "my-first-plugin",
+  "description": "我的第一个 Claude Code 插件 - 包含一些实用的命令和技能",
+  "version": "1.0.0",
+  "author": {
+    "name": "AndyKong",
+    "email": "andykong2020@example.com"
+  },
+  "homepage": "https://github.com/AndyKong2020/my-first-plugin",
+  "repository": "https://github.com/AndyKong2020/my-first-plugin",
+  "license": "MIT",
+  "keywords": ["example", "utilities", "greeting"],
+  "category": "utilities"
+}
