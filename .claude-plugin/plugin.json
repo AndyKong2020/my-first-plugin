@@ -9,6 +9,5 @@
   "homepage": "https://github.com/AndyKong2020/my-first-plugin",
   "repository": "https://github.com/AndyKong2020/my-first-plugin",
   "license": "MIT",
-  "keywords": ["example", "utilities", "greeting"],
-  "category": "utilities"
+  "keywords": ["example", "utilities", "greeting"]
 }
